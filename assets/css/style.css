@@ -110,6 +110,25 @@ video {
   color: var(--ink-muted);
 }
 
+.brand-whatsapp {
+  margin: 0.22rem 0 0;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.brand-whatsapp a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--whatsapp);
+  text-decoration: none;
+}
+
+.brand-whatsapp a:hover {
+  color: var(--whatsapp-hover);
+  text-decoration: underline;
+}
+
 .header-actions {
   display: flex;
   align-items: center;
