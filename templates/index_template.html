@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ meta_title }}</title>
+  <meta name="description" content="{{ meta_description }}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{{ site_canonical }}">
+
+  <!-- Open Graph / WhatsApp / Redes Sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="{{ corretora_nome }}">
+  <meta property="og:title" content="{{ meta_title }}">
+  <meta property="og:description" content="{{ meta_description }}">
+  <meta property="og:url" content="{{ site_canonical }}">
+  {% if og_image_url %}
+  <meta property="og:image" content="{{ og_image_url }}">
+  <meta property="og:image:alt" content="Catálogo de imóveis em {{ corretora_cidade }} — {{ corretora_nome }}">
+  {% endif %}
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ meta_title }}">
+  <meta name="twitter:description" content="{{ meta_description }}">
+  {% if og_image_url %}
+  <meta name="twitter:image" content="{{ og_image_url }}">
+  {% endif %}
+
+  <!-- Tipografia moderna e sóbria -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Schema.org JSON-LD (RealEstateAgent + ItemList/RealEstateListing) -->
+  <script type="application/ld+json">
+{{ json_ld_str | safe }}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <img
+          class="brand-avatar"
+          src="assets/img/teresa-perfil.webp"
+          alt="Foto de perfil de {{ corretora_nome }}, corretora de imóveis em {{ corretora_cidade }}"
+          width="76"
+          height="76"
+          decoding="async"
+        >
+        <div class="brand">
+          <span class="brand-creci">{{ corretora_creci }}</span>
+          <h1 class="brand-name">{{ corretora_nome }}</h1>
+          <p class="brand-location">Imóveis selecionados em {{ corretora_cidade }}</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a
+          class="btn btn-instagram"
+          href="https://www.instagram.com/{{ instagram_perfil }}/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram @{{ instagram_perfil }}"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          @{{ instagram_perfil }}
+        </a>
+        <a
+          class="btn btn-whatsapp"
+          href="{{ whatsapp_url_geral }}"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.84 11.84 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.47-4.44 9.9-9.9 9.9zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+          </svg>
+          Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-visual">
+          <img
+            class="hero-caricature"
+            src="assets/img/teresa-caricatura.webp"
+            alt="Caricatura de {{ corretora_nome }}, corretora de imóveis em {{ corretora_cidade }}"
+            width="165"
+            height="307"
+            decoding="async"
+          >
+        </div>
+        <div class="hero-copy">
+          <h2>Encontre o imóvel que atende às suas necessidades sob as melhores condições do mercado!</h2>
+        </div>
+        <div class="hero-stats" aria-label="Resumo do catálogo">
+          <div class="stat">
+            <strong>{{ imoveis | length }}</strong>
+            <span>Imóveis disponíveis</span>
+          </div>
+          <div class="stat">
+            <strong>{{ localidades | length }}</strong>
+            <span>Localidades atendidas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="filters-section" aria-label="Filtros de busca de imóveis">
+      <div class="container">
+        <div class="filters-bar">
+          <div class="filter-group filter-search">
+            <label for="filtro-busca">Busca livre</label>
+            <input
+              type="search"
+              id="filtro-busca"
+              placeholder="Ex: Capim Macio, Ponta Negra, vista mar, condomínio..."
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="filter-group">
+            <label for="filtro-tipo">Tipo de imóvel</label>
+            <select id="filtro-tipo">
+              <option value="">Todos os tipos</option>
+              {% for tipo in tipos %}
+              <option value="{{ tipo }}">{{ tipo }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filtro-localidade">Localidade</label>
+            <select id="filtro-localidade">
+              <option value="">Todas as localidades</option>
+              {% for loc in localidades %}
+              <option value="{{ loc }}">{{ loc }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filtro-preco">Preço</label>
+            <select id="filtro-preco">
+              <option value="">Qualquer preço</option>
+              <option value="locacao">Locação (Aluguel)</option>
+              <option value="venda-ate-250k">Venda até R$ 250 mil</option>
+              <option value="venda-250k-500k">Venda R$ 250 mil a R$ 500 mil</option>
+              <option value="venda-500k-1m">Venda R$ 500 mil a R$ 1 milhão</option>
+              <option value="venda-acima-1m">Venda acima de R$ 1 milhão</option>
+              <option value="sob-consulta">Sob consulta</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filtro-metragem">Metragem (m²)</label>
+            <select id="filtro-metragem">
+              <option value="">Qualquer metragem</option>
+              <option value="ate-60">Até 60 m²</option>
+              <option value="60-120">60 a 120 m²</option>
+              <option value="120-250">120 a 250 m²</option>
+              <option value="acima-250">Acima de 250 m²</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filtro-quartos">Quartos</label>
+            <select id="filtro-quartos">
+              <option value="">Qualquer nº</option>
+              <option value="1">1+ quarto</option>
+              <option value="2">2+ quartos</option>
+              <option value="3">3+ quartos</option>
+              <option value="4">4+ quartos</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filtro-vagas">Vagas</label>
+            <select id="filtro-vagas">
+              <option value="">Qualquer nº</option>
+              <option value="1">1+ vaga</option>
+              <option value="2">2+ vagas</option>
+              <option value="3">3+ vagas</option>
+            </select>
+          </div>
+
+          <button type="button" id="btn-limpar-filtros" class="btn btn-ghost">
+            Limpar filtros
+          </button>
+        </div>
+
+        <p class="results-summary" id="results-summary" aria-live="polite">
+          Exibindo <strong>{{ imoveis | length }}</strong> de {{ imoveis | length }} imóveis
+        </p>
+      </div>
+    </section>
+
+    <section class="catalog-section" aria-label="Lista de imóveis disponíveis">
+      <div class="container">
+        <div class="property-grid" id="property-grid">
+          {% for im in imoveis %}
+          <article
+            class="property-card"
+            id="imovel-{{ im.id }}"
+            data-id="{{ im.id }}"
+            data-tipo="{{ im.tipo }}"
+            data-tipos="{{ im.tags_tipo | join('|') }}"
+            data-localidade="{{ im.localidade }}"
+            data-operacao="{{ im.operacao }}"
+            data-preco="{{ im.preco_numerico_attr }}"
+            data-metragem="{{ im.metragem_numerico_attr }}"
+            data-quartos="{{ im.quartos_numerico_attr }}"
+            data-vagas="{{ im.vagas_numerico_attr }}"
+            data-busca="{{ im.texto_busca }}"
+            tabindex="0"
+            role="button"
+            aria-label="Ver detalhes de {{ im.titulo }}"
+          >
+            <div class="card-media">
+              {% if im.imagem_capa %}
+              <img
+                src="{{ im.imagem_capa.src }}"
+                alt="{{ im.imagem_capa.alt }}"
+                width="{{ im.imagem_capa.width }}"
+                height="{{ im.imagem_capa.height }}"
+                loading="lazy"
+                decoding="async"
+              >
+              {% else %}
+              <div class="card-media-placeholder">Sem imagem</div>
+              {% endif %}
+
+              <div class="card-type-badges">
+                {% for tag in im.tags_tipo %}
+                <span class="badge {% if tag == 'Lançamento' %}badge-launch{% else %}badge-type{% endif %}">{{ tag }}</span>
+                {% endfor %}
+              </div>
+
+              {% if im.tem_video %}
+              <span class="badge badge-video" aria-label="Contém vídeo">▶ Vídeo</span>
+              {% elif (im.imagens | length) > 1 %}
+              <span class="badge badge-count">{{ im.imagens | length }} fotos</span>
+              {% endif %}
+            </div>
+
+            <div class="card-body">
+              <div class="card-location">{{ im.localidade }} · {{ im.cidade }}</div>
+              <h3 class="card-title">{{ im.titulo }}</h3>
+              <p class="card-price">{{ im.preco }}</p>
+
+              {% if im.quartos or im.vagas or im.metragem %}
+              <ul class="card-specs" aria-label="Características do imóvel">
+                {% if im.quartos %}<li>{{ im.quartos }}</li>{% endif %}
+                {% if im.vagas %}<li>{{ im.vagas }}</li>{% endif %}
+                {% if im.metragem %}<li>{{ im.metragem }}</li>{% endif %}
+              </ul>
+              {% endif %}
+
+              {% if im.descricao_limpa %}
+              <p class="card-excerpt">{{ im.descricao_limpa[:140] }}{% if im.descricao_limpa | length > 140 %}…{% endif %}</p>
+              {% endif %}
+
+              <div class="card-footer">
+                <span class="card-cta-detail">Ver fotos e detalhes →</span>
+              </div>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <h3>Nenhum imóvel encontrado com esses filtros</h3>
+          <p>Tente remover um filtro ou buscar por outra localidade em {{ corretora_cidade }}.</p>
+          <button type="button" id="btn-reset-empty" class="btn btn-primary">Mostrar todos os imóveis</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>{{ corretora_nome }}</strong> · {{ corretora_creci }}<br>
+        Atendimento imobiliário em {{ corretora_cidade }}
+        {% if whatsapp_display %} · WhatsApp: {{ whatsapp_display }}{% endif %}
+      </div>
+      <div class="footer-meta">
+        © {{ ano_atual }}
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de detalhes com galeria (imagens + vídeo) -->
+  <div class="modal-backdrop" id="property-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Fechar janela">×</button>
+      <div class="modal-layout">
+        <div class="modal-gallery">
+          <div class="gallery-stage-wrap">
+            <div class="gallery-stage" id="gallery-stage"></div>
+            <button
+              type="button"
+              class="gallery-zoom-btn"
+              id="gallery-zoom-btn"
+              aria-label="Ampliar foto"
+              title="Ampliar foto"
+              hidden
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              <span>Ampliar</span>
+            </button>
+          </div>
+          <div class="gallery-controls" id="gallery-controls">
+            <button type="button" class="gallery-nav" id="gallery-prev" aria-label="Mídia anterior">‹</button>
+            <span class="gallery-counter" id="gallery-counter">1 / 1</span>
+            <button type="button" class="gallery-nav" id="gallery-next" aria-label="Próxima mídia">›</button>
+          </div>
+          <div class="gallery-thumbs" id="gallery-thumbs"></div>
+        </div>
+
+        <div class="modal-info">
+          <div class="modal-badges">
+            <div class="modal-type-badges" id="modal-tipos"></div>
+            <span class="modal-location" id="modal-location"></span>
+          </div>
+          <h2 id="modal-title"></h2>
+          <p class="modal-price" id="modal-price"></p>
+          <ul class="card-specs modal-specs" id="modal-specs"></ul>
+          <div class="modal-description" id="modal-description"></div>
+
+          <div class="modal-actions">
+            <a id="modal-whatsapp" class="btn btn-whatsapp btn-lg" href="#" target="_blank" rel="noopener noreferrer">
+              Tenho interesse (WhatsApp)
+            </a>
+            <a id="modal-instagram" class="btn btn-instagram-outline" href="#" target="_blank" rel="noopener noreferrer">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              Ver post no Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox para visualização ampliada das fotos (retorna ao modal ao fechar) -->
+  <div class="lightbox-backdrop" id="image-lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada do imóvel" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Voltar ao anúncio">
+      × Voltar ao anúncio
+    </button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Foto anterior">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-counter" id="lightbox-counter"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Próxima foto">›</button>
+  </div>
+
+  <!-- Dados estruturados embutidos para interação instantânea do modal sem fetch -->
+  <script id="imoveis-data" type="application/json">{{ imoveis_json_str | safe }}</script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

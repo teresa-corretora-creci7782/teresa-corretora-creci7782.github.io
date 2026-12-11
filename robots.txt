@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /raw_ig/
+Disallow: /scripts/
+Disallow: /templates/
+
+Sitemap: https://teresa-corretora-creci7782.github.io/sitemap.xml

@@ -1,0 +1,17 @@
+# Dados brutos e credenciais
+raw_ig/
+.env
+
+# Ambiente Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
