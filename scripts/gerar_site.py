@@ -71,12 +71,54 @@ def extrair_metragem_numerica(texto: Optional[str]) -> Optional[float]:
     return max(valores) if valores else None
 
 
-def detectar_operacao(im: dict[str, Any]) -> str:
+def normalizar_localidade(im: dict[str, Any]) -> str:
+    bairro = (im.get("bairro") or "").strip()
+    contexto = f"{im.get('titulo', '')} {im.get('descricao_limpa', '')} {bairro}".lower()
+    if "yby natureza" in contexto:
+        return "Parque das Nações"
+    if "veredas" in contexto or bairro.lower() in {"av. ayrton senna", "vila park"}:
+        return "Ponta Negra"
+    if not bairro or bairro.lower() in {"não informado", "nao informado", "indefinido"}:
+        return "Natal-RN e Região"
+    return bairro
+
+
+def detectar_finalidades(im: dict[str, Any]) -> list[str]:
+    existentes = im.get("finalidades")
+    if isinstance(existentes, list) and existentes:
+        return existentes
+
     preco_txt = (im.get("preco") or "").lower()
+    desc_txt = (im.get("descricao_limpa") or "").lower()
     preco_num = im.get("preco_numerico")
-    if "/mês" in preco_txt or "/mes" in preco_txt or "locação" in preco_txt or "aluguel" in preco_txt:
-        return "locacao"
-    if preco_num is not None and float(preco_num) < 15000:
+
+    eh_aluguel = (
+        "/mês" in preco_txt
+        or "/mes" in preco_txt
+        or "locação" in preco_txt
+        or "aluguel" in preco_txt
+        or "para locação" in desc_txt
+        or "disponível para locação" in desc_txt
+        or "valor da locação" in desc_txt
+        or (preco_num is not None and float(preco_num) < 15000)
+    )
+    eh_venda = (
+        "locação e venda" in desc_txt
+        or "venda e locação" in desc_txt
+        or not eh_aluguel
+    )
+
+    finalidades: list[str] = []
+    if eh_venda:
+        finalidades.append("Venda")
+    if eh_aluguel:
+        finalidades.append("Aluguel")
+    return finalidades or ["Venda"]
+
+
+def detectar_operacao(im: dict[str, Any]) -> str:
+    fins = detectar_finalidades(im)
+    if fins == ["Aluguel"]:
         return "locacao"
     return "venda"
 
@@ -288,10 +330,13 @@ def main() -> int:
             if t:
                 tipos_set.add(t)
 
-        localidade = (im.get("bairro") or "").strip() or "Natal-RN e Região"
+        localidade = normalizar_localidade(im)
+        im["bairro"] = localidade
         im["localidade"] = localidade
         localidades_set.add(localidade)
 
+        finalidades = detectar_finalidades(im)
+        im["finalidades"] = finalidades
         im["operacao"] = detectar_operacao(im)
         im["preco_numerico_attr"] = (
             "" if im.get("preco_numerico") is None else f"{float(im['preco_numerico']):.2f}"
@@ -306,6 +351,7 @@ def main() -> int:
         partes_busca = [
             im.get("titulo", ""),
             " ".join(tags_tipo),
+            " ".join(finalidades),
             localidade,
             im.get("cidade", ""),
             im.get("preco", ""),
@@ -384,6 +430,10 @@ def main() -> int:
         imoveis_json_str=json.dumps(imoveis, ensure_ascii=False).replace("</", "<\\/"),
         ano_atual=agora.year,
     )
+
+    # Persiste localidades e finalidades normalizadas em data/imoveis.json
+    catalogo["imoveis"] = imoveis
+    args.data.write_text(json.dumps(catalogo, ensure_ascii=False, indent=2), encoding="utf-8")
 
     (BASE_DIR / "index.html").write_text(html, encoding="utf-8")
     (BASE_DIR / "sitemap.xml").write_text(gerar_sitemap(site_url, lastmod), encoding="utf-8")

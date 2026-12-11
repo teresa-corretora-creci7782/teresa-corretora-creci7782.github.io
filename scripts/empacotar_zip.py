@@ -25,19 +25,31 @@ def main() -> int:
     for expected in (
         "Natal-RN e Região",
         "Encontre o imóvel que atende às suas necessidades sob as melhores condições do mercado!",
-        "Localidades atendidas",
+        "<span>Localidades</span>",
+        "Corretora Imobiliária - CRECI 7782-F",
         "teresa-perfil.webp",
         "teresa-caricatura.webp",
+        "filtro-finalidade",
         "filtro-localidade",
         "filtro-preco",
         "filtro-metragem",
         "filtro-quartos",
         "filtro-vagas",
+        "Parque das Nações",
         "© 2026",
     ):
         assert expected in html, f"Elemento esperado ausente no HTML: {expected}"
 
-    assert "Catálogo atualizado em" not in html, "Data de atualização ainda presente no rodapé!"
+    for forbidden in (
+        "Catálogo atualizado em",
+        "Localidades atendidas",
+        'class="brand-creci"',
+        'value="Av. Ayrton Senna"',
+        'value="YBY Natureza"',
+        'value="Condomínio YBY Natureza"',
+        'value="Vila Park"',
+    ):
+        assert forbidden not in html, f"Elemento proibido ainda presente no HTML: {forbidden}"
 
     ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S).group(1))
     emb = json.loads(re.search(r'<script id="imoveis-data" type="application/json">(.*?)</script>', html, re.S).group(1))

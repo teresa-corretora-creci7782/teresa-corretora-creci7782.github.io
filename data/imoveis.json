@@ -93,7 +93,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Apartamento"
-      ]
+      ],
+      "localidade": "Capim Macio",
+      "finalidades": [
+        "Aluguel"
+      ],
+      "operacao": "locacao",
+      "preco_numerico_attr": "1600.00",
+      "metragem_numerico_attr": "45.00",
+      "quartos_numerico_attr": "1",
+      "vagas_numerico_attr": "1",
+      "texto_busca": "apartamento mobiliado com 1 quarto em capim macio apartamento aluguel capim macio natal - rn r$ 1.600/mês 1 quarto 1 vaga 45 m² apartamento mobiliado com 45 m² disponível para locação no coração de capim macio. o imóvel conta com 1 quarto bem distribuído e 1 vaga de garagem coberta. o valor do aluguel de r$ 1.600,00 já inclui taxa de condomínio, água e iptu. localização privilegiada, próximo à avenida engenheiro roberto freire, shopping seaway, parque ecológico, supermercados, academias, farmácias e parada de ônibus.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Apartamento%20Mobiliado%20com%201%20Quarto%20em%20Capim%20Macio%20%28Capim%20Macio%2C%20R%24%201.600/m%C3%AAs%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DgLgLqDm2ya",
@@ -102,7 +113,7 @@
       "data_publicacao": "2026-11-25T21:32:10+00:00",
       "titulo": "Apartamento 2 Quartos no Única Veredas Villa Park",
       "tipo": "Lançamento",
-      "bairro": "Av. Ayrton Senna",
+      "bairro": "Ponta Negra",
       "cidade": "Natal - RN",
       "preco": "Sob consulta",
       "preco_numerico": null,
@@ -155,7 +166,18 @@
       "tags_tipo": [
         "Lançamento",
         "Apartamento"
-      ]
+      ],
+      "localidade": "Ponta Negra",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "",
+      "metragem_numerico_attr": "45.00",
+      "quartos_numerico_attr": "2",
+      "vagas_numerico_attr": "",
+      "texto_busca": "apartamento 2 quartos no única veredas villa park lançamento apartamento venda ponta negra natal - rn sob consulta 2 quartos (1 suíte) 43 m² a 45 m² lançamento única veredas villa park na av. ayrton senna. apartamentos de 2 quartos com suíte, varanda e opções com garden, de 43 m² a 45 m². área de lazer completa para toda a família. condições facilitadas de pagamento com parcelamento em até 80x, documentação grátis e uso de fgts.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Apartamento%202%20Quartos%20no%20%C3%9Anica%20Veredas%20Villa%20Park%20%28Ponta%20Negra%2C%20Sob%20consulta%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Dfz2Sx5mw1C",
@@ -204,7 +226,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Terreno"
-      ]
+      ],
+      "localidade": "Búzios",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "65000.00",
+      "metragem_numerico_attr": "408.00",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "terreno de 408 m² em búzios terreno venda búzios nísia floresta - rn r$ 65.000 408 m² terreno à venda em búzios com 408 m² de área total, localizado a apenas 300 metros da avenida principal. possui escritura pública regularizada, ideal para construção ou investimento.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Terreno%20de%20408%20m%C2%B2%20em%20B%C3%BAzios%20%28B%C3%BAzios%2C%20R%24%2065.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Dfz1k9YG0kj",
@@ -253,7 +286,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Terreno"
-      ]
+      ],
+      "localidade": "Búzios",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "95000.00",
+      "metragem_numerico_attr": "434.00",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "terreno de 434 m² à venda em búzios terreno venda búzios nísia floresta - rn r$ 95.000 434 m² terreno à venda com 434 m² de área privativa localizado na av. paulo salema, em búzios, em frente à pousada cabana de búzios. o imóvel possui escritura pública registrada.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Terreno%20de%20434%20m%C2%B2%20%C3%A0%20Venda%20em%20B%C3%BAzios%20%28B%C3%BAzios%2C%20R%24%2095.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DflCuucGyub",
@@ -386,7 +430,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Apartamento"
-      ]
+      ],
+      "localidade": "Capim Macio",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "195000.00",
+      "metragem_numerico_attr": "65.95",
+      "quartos_numerico_attr": "2",
+      "vagas_numerico_attr": "1",
+      "texto_busca": "apartamento 2 quartos em capim macio apartamento venda capim macio natal - rn r$ 195.000 2 quartos 1 vaga 65,95 m² apartamento à venda no bairro capim macio com 65,95 m² de área privativa. o imóvel conta com 2 quartos, sala, cozinha, área de serviço, banheiro social, dependência completa e 1 vaga de garagem coberta. o condomínio dispõe de área verde, espaço gourmet, playground e quadra. aceita financiamento bancário. condomínio no valor de r$ 300,00 (água inclusa) e iptu 2026 de r$ 649,00.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Apartamento%202%20Quartos%20em%20Capim%20Macio%20%28Capim%20Macio%2C%20R%24%20195.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DfFPb0TpW1w",
@@ -429,7 +484,18 @@
       "tags_tipo": [
         "Lançamento",
         "Terreno"
-      ]
+      ],
+      "localidade": "Praia de Pipa",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "lotes em condomínio de alto padrão no pipa golf 2 lançamento terreno venda praia de pipa pipa - rn sob consulta empreendimento de alto padrão em pipa! o pipa golf 2 oferece lotes em condomínio fechado com estrutura completa de lazer. condições imperdíveis com parcelas a partir de r$ 599,75.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Lotes%20em%20Condom%C3%ADnio%20de%20Alto%20Padr%C3%A3o%20no%20Pipa%20Golf%202%20%28Praia%20de%20Pipa%2C%20Sob%20consulta%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Dewfi8bRsmy",
@@ -466,7 +532,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Apartamento"
-      ]
+      ],
+      "localidade": "Natal",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "225000.00",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "apartamento no condomínio praia do forte apartamento venda natal natal - rn r$ 225.000 excelente oportunidade para comprar seu imóvel no condomínio praia do forte. valor promocional de r$ 225.000,00. aceita financiamento bancário. condomínio com área de lazer completa e piscina.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Apartamento%20no%20Condom%C3%ADnio%20Praia%20do%20Forte%20%28Natal%2C%20R%24%20225.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Deu0WrVx5hY",
@@ -508,7 +585,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Pitimbu",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "530000.00",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "3",
+      "vagas_numerico_attr": "",
+      "texto_busca": "casa com 3 quartos à venda em pitimbu casa venda pitimbu natal - rn r$ 530.000 3 quartos (1 suíte) casa à venda no bairro pitimbu, localizada em natal - rn. o imóvel dispõe de 3 quartos (sendo 1 suíte) e conta com móveis projetados. excelente oportunidade na zona sul por r$ 530.000,00.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20com%203%20Quartos%20%C3%A0%20Venda%20em%20Pitimbu%20%28Pitimbu%2C%20R%24%20530.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DeDShBHAG64",
@@ -641,7 +729,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Apartamento"
-      ]
+      ],
+      "localidade": "Ponta Negra",
+      "finalidades": [
+        "Aluguel"
+      ],
+      "operacao": "locacao",
+      "preco_numerico_attr": "4200.00",
+      "metragem_numerico_attr": "56.00",
+      "quartos_numerico_attr": "2",
+      "vagas_numerico_attr": "1",
+      "texto_busca": "apartamento mobiliado 2 quartos no duna barcane em ponta negra apartamento aluguel ponta negra natal - rn r$ 4.200/mês 2 quartos (1 suíte) 1 vaga 56 m² apartamento totalmente mobiliado para locação no condomínio duna barcane, localizado na avenida engenheiro roberto freire, em ponta negra. em andar alto e com vista livre para o mar, o imóvel de 56 m² dispõe de 2 quartos (1 suíte e 1 semi-suíte), ambientes climatizados, sala integrada e 1 vaga de garagem coberta. valor de locação inclui condomínio e iptu.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Apartamento%20Mobiliado%202%20Quartos%20no%20Duna%20Barcane%20em%20Ponta%20Negra%20%28Ponta%20Negra%2C%20R%24%204.200/m%C3%AAs%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Dd9kV1qJgUW",
@@ -683,7 +782,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Parnamirim",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "",
+      "metragem_numerico_attr": "74.00",
+      "quartos_numerico_attr": "2",
+      "vagas_numerico_attr": "2",
+      "texto_busca": "casa em condomínio fechado com 2 quartos no portal da liberdade casa venda parnamirim parnamirim - rn sob consulta 2 quartos (1 suíte) 2 vagas 74 m² casas térreas de 74 m² no condomínio fechado portal da liberdade, localizado em parnamirim - rn. as residências possuem 2 quartos (sendo 1 suíte), quintal privativo e 2 vagas de garagem. o empreendimento conta com área de lazer estilo resort com piscina, quadra poliesportiva e portaria com segurança. financiamento facilitado pela caixa econômica federal dentro do programa minha casa minha vida, permitindo composição de renda de até 3 pessoas (renda familiar a partir de r$ 6.500) e entrada parcelada com a construtora. previsão de entrega para agosto de 2028.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20em%20Condom%C3%ADnio%20Fechado%20com%202%20Quartos%20no%20Portal%20da%20Liberdade%20%28Parnamirim%2C%20Sob%20consulta%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Dd7f5ixgG5X",
@@ -768,7 +878,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Natal",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "casa à venda em natal casa venda natal natal - rn sob consulta casa residencial disponível para venda. o imóvel possui área externa com quintal, varanda coberta, salas integradas e estrutura murada com grade frontal. excelente opção para moradia ou investimento em reforma.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20%C3%A0%20Venda%20em%20Natal%20%28Natal%2C%20Sob%20consulta%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Dd7epAMASS9",
@@ -810,7 +931,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Ponta Negra",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "395000.00",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "2",
+      "vagas_numerico_attr": "1",
+      "texto_busca": "casas com 2 suítes no pérola das dunas em ponta negra casa venda ponta negra natal - rn a partir de r$ 395.000 2 suítes 1 vaga em ponta negra, o residencial pérola das dunas oferece unidades a partir de r$ 395.000,00. as casas contam com sala e cozinha integradas, lavabo, lavanderia, 2 suítes, garagem e um solário privativo.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casas%20com%202%20Su%C3%ADtes%20no%20P%C3%A9rola%20das%20Dunas%20em%20Ponta%20Negra%20%28Ponta%20Negra%2C%20A%20partir%20de%20R%24%20395.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Dd7YWhLJVpa",
@@ -852,7 +984,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Apartamento"
-      ]
+      ],
+      "localidade": "Emaús",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "190000.00",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "apartamento no condomínio parque nova colina em emaús apartamento venda emaús parnamirim - rn r$ 190.000 oportunidade única no condomínio parque nova colina, localizado no bairro emaús. valor reduzido para r$ 190.000,00. condição de pagamento: somente à vista. contacte para mais informações.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Apartamento%20no%20Condom%C3%ADnio%20Parque%20Nova%20Colina%20em%20Ema%C3%BAs%20%28Ema%C3%BAs%2C%20R%24%20190.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Dd7JV4zG0rd",
@@ -943,7 +1086,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Ponta Negra",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "395000.00",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "2",
+      "vagas_numerico_attr": "1",
+      "texto_busca": "casa em condomínio com 2 suítes em ponta negra casa venda ponta negra natal - rn a partir de r$ 395.000 2 suítes 1 vaga oportunidade no condomínio pérola das dunas, localizado no bairro de ponta negra. o imóvel conta com 2 suítes, lavabo no térreo, ambiente integrado para sala e cozinha, lavanderia, vaga de garagem e solário para momentos em família.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20em%20Condom%C3%ADnio%20com%202%20Su%C3%ADtes%20em%20Ponta%20Negra%20%28Ponta%20Negra%2C%20A%20partir%20de%20R%24%20395.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Dd2gygpAkaP",
@@ -981,7 +1135,18 @@
       "tags_tipo": [
         "Lançamento",
         "Terreno"
-      ]
+      ],
+      "localidade": "Natal",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "terrenos em condomínio fechado - green club 4 lançamento terreno venda natal natal - rn sob consulta lançamento do condomínio fechado green club 4. oferece terrenos com infraestrutura de lazer premium, segurança total e contato com a natureza. cadastro de pré-reserva aberto para garantir as melhores localizações e condições de lançamento.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Terrenos%20em%20Condom%C3%ADnio%20Fechado%20-%20Green%20Club%204%20%28Natal%2C%20Sob%20consulta%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "Ddmrx8-JSfP",
@@ -990,7 +1155,7 @@
       "data_publicacao": "2026-09-22T21:20:32+00:00",
       "titulo": "Casa Duplex 4 Suítes no Condomínio YBY Natureza",
       "tipo": "Casa",
-      "bairro": "YBY Natureza",
+      "bairro": "Parque das Nações",
       "cidade": "Natal - RN",
       "preco": "R$ 1.650.000",
       "preco_numerico": 1650000.0,
@@ -1023,7 +1188,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Parque das Nações",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "1650000.00",
+      "metragem_numerico_attr": "240.00",
+      "quartos_numerico_attr": "4",
+      "vagas_numerico_attr": "",
+      "texto_busca": "casa duplex 4 suítes no condomínio yby natureza casa venda parque das nações natal - rn r$ 1.650.000 4 suítes 240 m² casa duplex nova no condomínio yby natureza com 240 m² de área construída em terreno de 390 m². o imóvel dispõe de 4 suítes (sendo 1 suíte máster com closet e varanda, 2 suítes com closet e 1 suíte/escritório no pavimento inferior), sala ampla com pé-direito duplo, cozinha americana, despensa, área gourmet e dependência de empregada. conta com acabamento premium: piso 1x1m, metais e louças deca, esquadrias de pvc, pele de vidro e detalhes em concreto ripado.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20Duplex%204%20Su%C3%ADtes%20no%20Condom%C3%ADnio%20YBY%20Natureza%20%28Parque%20das%20Na%C3%A7%C3%B5es%2C%20R%24%201.650.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DdmrkGwm2c8",
@@ -1032,7 +1208,7 @@
       "data_publicacao": "2026-09-22T21:16:56+00:00",
       "titulo": "Casa Duplex de Alto Padrão com 4 Suítes no Condomínio YBY Natureza",
       "tipo": "Casa",
-      "bairro": "Condomínio YBY Natureza",
+      "bairro": "Parque das Nações",
       "cidade": "Natal - RN",
       "preco": "R$ 1.650.000",
       "preco_numerico": 1650000.0,
@@ -1132,7 +1308,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Parque das Nações",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "1650000.00",
+      "metragem_numerico_attr": "240.00",
+      "quartos_numerico_attr": "4",
+      "vagas_numerico_attr": "",
+      "texto_busca": "casa duplex de alto padrão com 4 suítes no condomínio yby natureza casa venda parque das nações natal - rn r$ 1.650.000 4 suítes 240 m² casa duplex nova de alto padrão localizada no prestigiado condomínio yby natureza. possui 240 m² de área construída em terreno de 390 m². o pavimento superior é composto por 3 suítes com closet (sendo 1 máster com varanda privativa). o pavimento inferior oferece 1 suíte reversível para escritório, sala imponente com pé-direito duplo, cozinha americana integrada com despensa, dependência completa de empregada e área gourmet exclusiva. conta com acabamentos premium como metais deca, esquadrias em pvc, pele de vidro na fachada e pisos em porcelanato de grandes formatos (1x1m).",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20Duplex%20de%20Alto%20Padr%C3%A3o%20com%204%20Su%C3%ADtes%20no%20Condom%C3%ADnio%20YBY%20Natureza%20%28Parque%20das%20Na%C3%A7%C3%B5es%2C%20R%24%201.650.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DdXrUo2g7w4",
@@ -1174,7 +1361,19 @@
       "subtipo": null,
       "tags_tipo": [
         "Apartamento"
-      ]
+      ],
+      "localidade": "Praia do Forte",
+      "finalidades": [
+        "Venda",
+        "Aluguel"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "apartamento em praia do forte apartamento venda aluguel praia do forte natal - rn sob consulta imóvel disponível para locação e venda localizado na região de praia do forte, em natal - rn.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Apartamento%20em%20Praia%20do%20Forte%20%28Praia%20do%20Forte%2C%20Sob%20consulta%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DdSaUGNAxHG",
@@ -1183,7 +1382,7 @@
       "data_publicacao": "2026-09-15T00:24:53+00:00",
       "titulo": "Única Veredas Vila Park",
       "tipo": "Lançamento",
-      "bairro": "Vila Park",
+      "bairro": "Ponta Negra",
       "cidade": "Natal - RN",
       "preco": "Sob consulta",
       "preco_numerico": null,
@@ -1217,7 +1416,18 @@
       "tags_tipo": [
         "Lançamento",
         "Apartamento"
-      ]
+      ],
+      "localidade": "Ponta Negra",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "única veredas vila park lançamento apartamento venda ponta negra natal - rn sob consulta conheça o empreendimento única veredas vila park, localizado na av. airton senna com a qualidade moura dubeux. imóvel elegível para compra através do programa minha casa minha vida, contando com excelentes condições e facilidades no parcelamento da entrada.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20%C3%9Anica%20Veredas%20Vila%20Park%20%28Ponta%20Negra%2C%20Sob%20consulta%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DdSZAOfALOp",
@@ -1332,7 +1542,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Apartamento"
-      ]
+      ],
+      "localidade": "Ponta Negra",
+      "finalidades": [
+        "Aluguel"
+      ],
+      "operacao": "locacao",
+      "preco_numerico_attr": "3800.00",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "2",
+      "vagas_numerico_attr": "",
+      "texto_busca": "apartamento mobiliado no edifício cristallo apartamento aluguel ponta negra natal - rn r$ 3.800/mês 2 quartos (1 suíte) excelente apartamento mobiliado disponível para locação no edifício cristallo, localizado em ponta negra, natal - rn. o imóvel conta com 2 quartos, sendo 1 suíte. valor da locação já inclui iptu e condomínio.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Apartamento%20Mobiliado%20no%20Edif%C3%ADcio%20Cristallo%20%28Ponta%20Negra%2C%20R%24%203.800/m%C3%AAs%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DdJtpQaDiKy",
@@ -1413,7 +1634,18 @@
       "tags_tipo": [
         "Lançamento",
         "Apartamento"
-      ]
+      ],
+      "localidade": "Candelária",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "",
+      "metragem_numerico_attr": "70.00",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "mood candelária - lançamento moura dubeux lançamento apartamento venda candelária natal - rn sob consulta 59 m² e 70 m² conheça o mood candelária, empreendimento com padrão de qualidade moura dubeux e previsão de entrega em setembro de 2027. unidades com 59 m² e 70 m², excelente localização com lazer completo e infraestrutura moderna.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Mood%20Candel%C3%A1ria%20-%20Lan%C3%A7amento%20Moura%20Dubeux%20%28Candel%C3%A1ria%2C%20Sob%20consulta%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DdGreykpQqL",
@@ -1455,7 +1687,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Capim Macio",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "casa à venda em capim macio casa venda capim macio natal - rn sob consulta excelente casa à venda localizada no bairro de capim macio, em natal - rn. ótima oportunidade na região.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20%C3%A0%20Venda%20em%20Capim%20Macio%20%28Capim%20Macio%2C%20Sob%20consulta%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DbakKaSJSbU",
@@ -1497,7 +1740,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Capim Macio",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "casa residencial ou comercial em capim macio casa venda capim macio natal - rn sob consulta excelente oportunidade em capim macio, ideal tanto para uso residencial quanto comercial. imóvel com ótima localização, aceita financiamento bancário.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20Residencial%20ou%20Comercial%20em%20Capim%20Macio%20%28Capim%20Macio%2C%20Sob%20consulta%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DbW9XdCADj7",
@@ -1534,7 +1788,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Apartamento"
-      ]
+      ],
+      "localidade": "Capim Macio",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "1050000.00",
+      "metragem_numerico_attr": "109.00",
+      "quartos_numerico_attr": "4",
+      "vagas_numerico_attr": "",
+      "texto_busca": "apartamento 4 quartos no condomínio saint charbel apartamento venda capim macio natal - rn r$ 1.050.000 4 quartos (2 suítes) 109 m² apartamento com vista privilegiada no condomínio saint charbel, localizado em capim macio, natal - rn. o imóvel possui 109 m² de área privativa, 4 quartos sendo 2 suítes, sala ampla para dois ambientes, varanda espaçosa com vista panorâmica e excelente ventilação natural. o condomínio oferece área de lazer completa com piscina, academia, quadra poliesportiva, playground e brinquedoteca.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Apartamento%204%20Quartos%20no%20Condom%C3%ADnio%20Saint%20Charbel%20%28Capim%20Macio%2C%20R%24%201.050.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DbB6wYwJrxJ",
@@ -1576,7 +1841,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Lagoa do Bonfim",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "900000.00",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "",
+      "vagas_numerico_attr": "",
+      "texto_busca": "casa em condomínio na lagoa do bonfim casa venda lagoa do bonfim nísia floresta - rn r$ 900.000 refúgio de luxo no condomínio rancho mourão, na lagoa do bonfim. projeto moderno integrado com a natureza, ambientes amplos ideais para receber a família e amigos. o condomínio oferece segurança 24h, acesso à lagoa, píer e muito verde. valor do investimento: r$ 900.000,00 (não aceita financiamento bancário).",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20em%20Condom%C3%ADnio%20na%20Lagoa%20do%20Bonfim%20%28Lagoa%20do%20Bonfim%2C%20R%24%20900.000%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     },
     {
       "id": "DbBLpBgAGmj",
@@ -1649,7 +1925,18 @@
       "subtipo": null,
       "tags_tipo": [
         "Casa"
-      ]
+      ],
+      "localidade": "Neópolis",
+      "finalidades": [
+        "Venda"
+      ],
+      "operacao": "venda",
+      "preco_numerico_attr": "510630.00",
+      "metragem_numerico_attr": "",
+      "quartos_numerico_attr": "3",
+      "vagas_numerico_attr": "1",
+      "texto_busca": "casa em condomínio belo jardim no neópolis casa venda neópolis natal - rn a partir de r$ 510.630,00 3 quartos (1 suíte) 1 vaga condomínio residencial belo jardim, localizado em neópolis, a 200 metros da av. abel cabral. casas prontas para morar com 3 quartos, sendo 1 suíte, acabamento de excelência, jardim privativo e estrutura completa de lazer e segurança.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20em%20Condom%C3%ADnio%20Belo%20Jardim%20no%20Ne%C3%B3polis%20%28Ne%C3%B3polis%2C%20A%20partir%20de%20R%24%20510.630%2C00%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     }
   ],
   "total_indisponiveis_removidos": 4

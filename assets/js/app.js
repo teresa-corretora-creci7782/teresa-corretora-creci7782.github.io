@@ -4,12 +4,7 @@
   const imoveisMap = new Map(imoveis.map((item) => [item.id, item]));
 
   const inputBusca = document.getElementById("filtro-busca");
-  const selectTipo = document.getElementById("filtro-tipo");
-  const selectLocalidade = document.getElementById("filtro-localidade");
-  const selectPreco = document.getElementById("filtro-preco");
-  const selectMetragem = document.getElementById("filtro-metragem");
-  const selectQuartos = document.getElementById("filtro-quartos");
-  const selectVagas = document.getElementById("filtro-vagas");
+  const multiSelects = Array.from(document.querySelectorAll(".multi-select"));
   const btnLimpar = document.getElementById("btn-limpar-filtros");
   const btnResetEmpty = document.getElementById("btn-reset-empty");
   const summaryEl = document.getElementById("results-summary");
@@ -24,51 +19,109 @@
       .trim();
   }
 
-  function matchPreco(faixa, operacao, precoStr) {
-    if (!faixa) return true;
+  function fecharMenus(exceto = null) {
+    multiSelects.forEach((ms) => {
+      if (ms === exceto) return;
+      const trigger = ms.querySelector(".multi-select-trigger");
+      const menu = ms.querySelector(".multi-select-menu");
+      if (trigger) trigger.setAttribute("aria-expanded", "false");
+      if (menu) menu.hidden = true;
+    });
+  }
+
+  function atualizarRotuloMultiSelect(ms) {
+    const placeholder = ms.dataset.placeholder || "Todos";
+    const labelEl = ms.querySelector(".multi-select-label");
+    const checked = Array.from(ms.querySelectorAll('input[type="checkbox"]:checked'));
+
+    ms.classList.toggle("has-selection", checked.length > 0);
+    if (!labelEl) return;
+
+    if (checked.length === 0) {
+      labelEl.textContent = placeholder;
+    } else if (checked.length === 1) {
+      labelEl.textContent = checked[0].nextElementSibling?.textContent || checked[0].value;
+    } else {
+      const primeiro = checked[0].nextElementSibling?.textContent || checked[0].value;
+      labelEl.textContent = `${primeiro} +${checked.length - 1}`;
+    }
+  }
+
+  function obterSelecionados(filterName) {
+    const ms = multiSelects.find((el) => el.dataset.filter === filterName);
+    if (!ms) return [];
+    return Array.from(ms.querySelectorAll('input[type="checkbox"]:checked')).map((el) => el.value);
+  }
+
+  multiSelects.forEach((ms) => {
+    const trigger = ms.querySelector(".multi-select-trigger");
+    const menu = ms.querySelector(".multi-select-menu");
+
+    trigger?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const abrindo = menu?.hidden;
+      fecharMenus(ms);
+      if (menu) menu.hidden = !abrindo;
+      trigger.setAttribute("aria-expanded", abrindo ? "true" : "false");
+    });
+
+    menu?.addEventListener("click", (e) => e.stopPropagation());
+    menu?.addEventListener("change", () => {
+      atualizarRotuloMultiSelect(ms);
+      aplicarFiltros();
+    });
+  });
+
+  document.addEventListener("click", () => fecharMenus());
+
+  function matchPreco(faixa, finalidades, operacao, precoStr) {
     const temPreco = precoStr !== "" && !Number.isNaN(Number(precoStr));
     const valor = temPreco ? Number(precoStr) : null;
 
     if (faixa === "sob-consulta") return valor === null;
-    if (faixa === "locacao") return operacao === "locacao";
+    if (faixa === "locacao") return finalidades.includes("Aluguel") || operacao === "locacao";
     if (operacao === "locacao" || valor === null) return false;
 
     if (faixa === "venda-ate-250k") return valor <= 250000;
     if (faixa === "venda-250k-500k") return valor > 250000 && valor <= 500000;
     if (faixa === "venda-500k-1m") return valor > 500000 && valor <= 1000000;
     if (faixa === "venda-acima-1m") return valor > 1000000;
-    return true;
+    return false;
   }
 
   function matchMetragem(faixa, m2Str) {
-    if (!faixa) return true;
     if (m2Str === "" || Number.isNaN(Number(m2Str))) return false;
     const m2 = Number(m2Str);
     if (faixa === "ate-60") return m2 <= 60;
     if (faixa === "60-120") return m2 > 60 && m2 <= 120;
     if (faixa === "120-250") return m2 > 120 && m2 <= 250;
     if (faixa === "acima-250") return m2 > 250;
-    return true;
+    return false;
   }
 
-  function matchMinimo(minStr, valStr) {
-    if (!minStr) return true;
+  function matchContagem(opcao, valStr) {
     if (valStr === "" || Number.isNaN(Number(valStr))) return false;
-    return Number(valStr) >= Number(minStr);
+    const num = Number(valStr);
+    if (opcao.endsWith("+")) {
+      return num >= Number(opcao.slice(0, -1));
+    }
+    return num === Number(opcao);
   }
 
   function aplicarFiltros() {
     const termo = normalizar(inputBusca?.value);
-    const tipo = selectTipo?.value || "";
-    const localidade = selectLocalidade?.value || "";
-    const preco = selectPreco?.value || "";
-    const metragem = selectMetragem?.value || "";
-    const quartos = selectQuartos?.value || "";
-    const vagas = selectVagas?.value || "";
+    const selFinalidades = obterSelecionados("finalidade");
+    const selTipos = obterSelecionados("tipo");
+    const selLocalidades = obterSelecionados("localidade");
+    const selPrecos = obterSelecionados("preco");
+    const selMetragens = obterSelecionados("metragem");
+    const selQuartos = obterSelecionados("quartos");
+    const selVagas = obterSelecionados("vagas");
 
     let visiveis = 0;
 
     for (const card of cards) {
+      const cardFinalidades = (card.dataset.finalidades || "Venda").split("|");
       const cardTipos = (card.dataset.tipos || card.dataset.tipo || "").split("|");
       const cardLocalidade = card.dataset.localidade || "";
       const cardOperacao = card.dataset.operacao || "venda";
@@ -78,15 +131,25 @@
       const cardVagas = card.dataset.vagas || "";
       const cardBusca = normalizar(card.dataset.busca || card.textContent);
 
-      const okTipo = !tipo || cardTipos.includes(tipo);
-      const okLocalidade = !localidade || cardLocalidade === localidade;
-      const okPreco = matchPreco(preco, cardOperacao, cardPreco);
-      const okMetragem = matchMetragem(metragem, cardMetragem);
-      const okQuartos = matchMinimo(quartos, cardQuartos);
-      const okVagas = matchMinimo(vagas, cardVagas);
+      const okFinalidade =
+        selFinalidades.length === 0 || selFinalidades.some((f) => cardFinalidades.includes(f));
+      const okTipo = selTipos.length === 0 || selTipos.some((t) => cardTipos.includes(t));
+      const okLocalidade =
+        selLocalidades.length === 0 || selLocalidades.includes(cardLocalidade);
+      const okPreco =
+        selPrecos.length === 0 ||
+        selPrecos.some((faixa) => matchPreco(faixa, cardFinalidades, cardOperacao, cardPreco));
+      const okMetragem =
+        selMetragens.length === 0 ||
+        selMetragens.some((faixa) => matchMetragem(faixa, cardMetragem));
+      const okQuartos =
+        selQuartos.length === 0 || selQuartos.some((op) => matchContagem(op, cardQuartos));
+      const okVagas =
+        selVagas.length === 0 || selVagas.some((op) => matchContagem(op, cardVagas));
       const okBusca = !termo || cardBusca.includes(termo);
 
       const mostrar =
+        okFinalidade &&
         okTipo &&
         okLocalidade &&
         okPreco &&
@@ -109,22 +172,17 @@
 
   function limparFiltros() {
     if (inputBusca) inputBusca.value = "";
-    if (selectTipo) selectTipo.value = "";
-    if (selectLocalidade) selectLocalidade.value = "";
-    if (selectPreco) selectPreco.value = "";
-    if (selectMetragem) selectMetragem.value = "";
-    if (selectQuartos) selectQuartos.value = "";
-    if (selectVagas) selectVagas.value = "";
+    multiSelects.forEach((ms) => {
+      ms.querySelectorAll('input[type="checkbox"]').forEach((cb) => {
+        cb.checked = false;
+      });
+      atualizarRotuloMultiSelect(ms);
+    });
+    fecharMenus();
     aplicarFiltros();
   }
 
   inputBusca?.addEventListener("input", aplicarFiltros);
-  selectTipo?.addEventListener("change", aplicarFiltros);
-  selectLocalidade?.addEventListener("change", aplicarFiltros);
-  selectPreco?.addEventListener("change", aplicarFiltros);
-  selectMetragem?.addEventListener("change", aplicarFiltros);
-  selectQuartos?.addEventListener("change", aplicarFiltros);
-  selectVagas?.addEventListener("change", aplicarFiltros);
   btnLimpar?.addEventListener("click", limparFiltros);
   btnResetEmpty?.addEventListener("click", limparFiltros);
 
@@ -278,6 +336,7 @@
   function abrirModal(imovelId) {
     const im = imoveisMap.get(imovelId);
     if (!im || !modal) return;
+    fecharMenus();
 
     midiasAtuais = [];
     for (const vid of im.videos || []) {
@@ -295,6 +354,13 @@
         const span = document.createElement("span");
         span.className = "badge " + (tag === "Lançamento" ? "badge-launch" : "badge-type");
         span.textContent = tag;
+        modalTipos.appendChild(span);
+      });
+      const fins = im.finalidades?.length ? im.finalidades : ["Venda"];
+      fins.forEach((fin) => {
+        const span = document.createElement("span");
+        span.className = "badge " + (fin === "Aluguel" ? "badge-rent" : "badge-sale");
+        span.textContent = fin;
         modalTipos.appendChild(span);
       });
     }
@@ -369,6 +435,9 @@
   });
 
   document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      fecharMenus();
+    }
     if (lightbox && !lightbox.hidden) {
       if (e.key === "Escape") fecharLightbox();
       if (e.key === "ArrowLeft") navegarLightbox(-1);

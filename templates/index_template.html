@@ -46,14 +46,14 @@
         <img
           class="brand-avatar"
           src="assets/img/teresa-perfil.webp"
-          alt="Foto de perfil de {{ corretora_nome }}, corretora de imóveis em {{ corretora_cidade }}"
+          alt="Foto de perfil de {{ corretora_nome }}, corretora imobiliária em {{ corretora_cidade }}"
           width="76"
           height="76"
           decoding="async"
         >
         <div class="brand">
-          <span class="brand-creci">{{ corretora_creci }}</span>
           <h1 class="brand-name">{{ corretora_nome }}</h1>
+          <p class="brand-creci-line">Corretora Imobiliária - {{ corretora_creci }}</p>
           <p class="brand-location">Imóveis selecionados em {{ corretora_cidade }}</p>
         </div>
       </div>
@@ -95,7 +95,7 @@
           <img
             class="hero-caricature"
             src="assets/img/teresa-caricatura.webp"
-            alt="Caricatura de {{ corretora_nome }}, corretora de imóveis em {{ corretora_cidade }}"
+            alt="Caricatura de {{ corretora_nome }}, corretora imobiliária em {{ corretora_cidade }}"
             width="165"
             height="307"
             decoding="async"
@@ -111,7 +111,7 @@
           </div>
           <div class="stat">
             <strong>{{ localidades | length }}</strong>
-            <span>Localidades atendidas</span>
+            <span>Localidades</span>
           </div>
         </div>
       </div>
@@ -131,68 +131,112 @@
           </div>
 
           <div class="filter-group">
-            <label for="filtro-tipo">Tipo de imóvel</label>
-            <select id="filtro-tipo">
-              <option value="">Todos os tipos</option>
-              {% for tipo in tipos %}
-              <option value="{{ tipo }}">{{ tipo }}</option>
-              {% endfor %}
-            </select>
+            <span class="filter-label">Finalidade</span>
+            <div class="multi-select" id="filtro-finalidade" data-filter="finalidade" data-placeholder="Venda ou Aluguel">
+              <button type="button" class="multi-select-trigger" aria-expanded="false">
+                <span class="multi-select-label">Venda ou Aluguel</span>
+                <span class="multi-select-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="multi-select-menu" hidden>
+                <label class="multi-select-option"><input type="checkbox" value="Venda"><span>Venda</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="Aluguel"><span>Aluguel</span></label>
+              </div>
+            </div>
           </div>
 
           <div class="filter-group">
-            <label for="filtro-localidade">Localidade</label>
-            <select id="filtro-localidade">
-              <option value="">Todas as localidades</option>
-              {% for loc in localidades %}
-              <option value="{{ loc }}">{{ loc }}</option>
-              {% endfor %}
-            </select>
+            <span class="filter-label">Tipo de imóvel</span>
+            <div class="multi-select" id="filtro-tipo" data-filter="tipo" data-placeholder="Todos os tipos">
+              <button type="button" class="multi-select-trigger" aria-expanded="false">
+                <span class="multi-select-label">Todos os tipos</span>
+                <span class="multi-select-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="multi-select-menu" hidden>
+                {% for tipo in tipos %}
+                <label class="multi-select-option"><input type="checkbox" value="{{ tipo }}"><span>{{ tipo }}</span></label>
+                {% endfor %}
+              </div>
+            </div>
           </div>
 
           <div class="filter-group">
-            <label for="filtro-preco">Preço</label>
-            <select id="filtro-preco">
-              <option value="">Qualquer preço</option>
-              <option value="locacao">Locação (Aluguel)</option>
-              <option value="venda-ate-250k">Venda até R$ 250 mil</option>
-              <option value="venda-250k-500k">Venda R$ 250 mil a R$ 500 mil</option>
-              <option value="venda-500k-1m">Venda R$ 500 mil a R$ 1 milhão</option>
-              <option value="venda-acima-1m">Venda acima de R$ 1 milhão</option>
-              <option value="sob-consulta">Sob consulta</option>
-            </select>
+            <span class="filter-label">Localidade</span>
+            <div class="multi-select" id="filtro-localidade" data-filter="localidade" data-placeholder="Todas as localidades">
+              <button type="button" class="multi-select-trigger" aria-expanded="false">
+                <span class="multi-select-label">Todas as localidades</span>
+                <span class="multi-select-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="multi-select-menu" hidden>
+                {% for loc in localidades %}
+                <label class="multi-select-option"><input type="checkbox" value="{{ loc }}"><span>{{ loc }}</span></label>
+                {% endfor %}
+              </div>
+            </div>
           </div>
 
           <div class="filter-group">
-            <label for="filtro-metragem">Metragem (m²)</label>
-            <select id="filtro-metragem">
-              <option value="">Qualquer metragem</option>
-              <option value="ate-60">Até 60 m²</option>
-              <option value="60-120">60 a 120 m²</option>
-              <option value="120-250">120 a 250 m²</option>
-              <option value="acima-250">Acima de 250 m²</option>
-            </select>
+            <span class="filter-label">Preço</span>
+            <div class="multi-select" id="filtro-preco" data-filter="preco" data-placeholder="Qualquer preço">
+              <button type="button" class="multi-select-trigger" aria-expanded="false">
+                <span class="multi-select-label">Qualquer preço</span>
+                <span class="multi-select-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="multi-select-menu" hidden>
+                <label class="multi-select-option"><input type="checkbox" value="locacao"><span>Aluguel (Locação)</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="venda-ate-250k"><span>Venda até R$ 250 mil</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="venda-250k-500k"><span>Venda R$ 250 mil a R$ 500 mil</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="venda-500k-1m"><span>Venda R$ 500 mil a R$ 1 milhão</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="venda-acima-1m"><span>Venda acima de R$ 1 milhão</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="sob-consulta"><span>Sob consulta</span></label>
+              </div>
+            </div>
           </div>
 
           <div class="filter-group">
-            <label for="filtro-quartos">Quartos</label>
-            <select id="filtro-quartos">
-              <option value="">Qualquer nº</option>
-              <option value="1">1+ quarto</option>
-              <option value="2">2+ quartos</option>
-              <option value="3">3+ quartos</option>
-              <option value="4">4+ quartos</option>
-            </select>
+            <span class="filter-label">Metragem (m²)</span>
+            <div class="multi-select" id="filtro-metragem" data-filter="metragem" data-placeholder="Qualquer metragem">
+              <button type="button" class="multi-select-trigger" aria-expanded="false">
+                <span class="multi-select-label">Qualquer metragem</span>
+                <span class="multi-select-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="multi-select-menu" hidden>
+                <label class="multi-select-option"><input type="checkbox" value="ate-60"><span>Até 60 m²</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="60-120"><span>60 a 120 m²</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="120-250"><span>120 a 250 m²</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="acima-250"><span>Acima de 250 m²</span></label>
+              </div>
+            </div>
           </div>
 
           <div class="filter-group">
-            <label for="filtro-vagas">Vagas</label>
-            <select id="filtro-vagas">
-              <option value="">Qualquer nº</option>
-              <option value="1">1+ vaga</option>
-              <option value="2">2+ vagas</option>
-              <option value="3">3+ vagas</option>
-            </select>
+            <span class="filter-label">Quartos</span>
+            <div class="multi-select" id="filtro-quartos" data-filter="quartos" data-placeholder="Qualquer nº">
+              <button type="button" class="multi-select-trigger" aria-expanded="false">
+                <span class="multi-select-label">Qualquer nº</span>
+                <span class="multi-select-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="multi-select-menu" hidden>
+                <label class="multi-select-option"><input type="checkbox" value="1"><span>1 quarto</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="2"><span>2 quartos</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="3"><span>3 quartos</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="4+"><span>4+ quartos</span></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Vagas</span>
+            <div class="multi-select" id="filtro-vagas" data-filter="vagas" data-placeholder="Qualquer nº">
+              <button type="button" class="multi-select-trigger" aria-expanded="false">
+                <span class="multi-select-label">Qualquer nº</span>
+                <span class="multi-select-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="multi-select-menu" hidden>
+                <label class="multi-select-option"><input type="checkbox" value="1"><span>1 vaga</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="2"><span>2 vagas</span></label>
+                <label class="multi-select-option"><input type="checkbox" value="3+"><span>3+ vagas</span></label>
+              </div>
+            </div>
           </div>
 
           <button type="button" id="btn-limpar-filtros" class="btn btn-ghost">
@@ -216,6 +260,7 @@
             data-id="{{ im.id }}"
             data-tipo="{{ im.tipo }}"
             data-tipos="{{ im.tags_tipo | join('|') }}"
+            data-finalidades="{{ im.finalidades | join('|') }}"
             data-localidade="{{ im.localidade }}"
             data-operacao="{{ im.operacao }}"
             data-preco="{{ im.preco_numerico_attr }}"
@@ -244,6 +289,12 @@
               <div class="card-type-badges">
                 {% for tag in im.tags_tipo %}
                 <span class="badge {% if tag == 'Lançamento' %}badge-launch{% else %}badge-type{% endif %}">{{ tag }}</span>
+                {% endfor %}
+              </div>
+
+              <div class="card-deal-badges">
+                {% for fin in im.finalidades %}
+                <span class="badge {% if fin == 'Aluguel' %}badge-rent{% else %}badge-sale{% endif %}">{{ fin }}</span>
                 {% endfor %}
               </div>
 
@@ -291,7 +342,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>{{ corretora_nome }}</strong> · {{ corretora_creci }}<br>
+        <strong>{{ corretora_nome }}</strong> · Corretora Imobiliária - {{ corretora_creci }}<br>
         Atendimento imobiliário em {{ corretora_cidade }}
         {% if whatsapp_display %} · WhatsApp: {{ whatsapp_display }}{% endif %}
       </div>
