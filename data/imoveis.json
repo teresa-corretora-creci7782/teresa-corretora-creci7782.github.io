@@ -1,9 +1,142 @@
 {
-  "gerado_em": "2026-12-11T00:15:12.929402+00:00",
-  "total_analisados": 37,
-  "total_aprovados": 20,
-  "total_descartados": 7,
+  "gerado_em": "2026-12-18T20:50:44.959499+00:00",
+  "total_analisados": 5,
+  "total_aprovados": 21,
+  "total_novos": 1,
+  "total_descartados": 1,
   "imoveis": [
+    {
+      "id": "DhBfO66E20d",
+      "slug": "apartamento-pirangi-do-norte-dhbfo66e20d",
+      "url_instagram": "https://www.instagram.com/p/DhBfO66E20d/",
+      "data_publicacao": "2026-12-16T20:42:52+00:00",
+      "titulo": "Apartamento Mobiliado no Condomínio Porto Brasil",
+      "tipo": "Apartamento",
+      "subtipo": null,
+      "tags_tipo": [
+        "Apartamento"
+      ],
+      "bairro": "Pirangi do Norte",
+      "cidade": "Parnamirim - RN",
+      "preco": "R$ 1.700/dia",
+      "preco_numerico": 1700.0,
+      "quartos": "3 suítes",
+      "vagas": null,
+      "metragem": "150 m²",
+      "descricao_limpa": "Excelente apartamento mobiliado no Condomínio Porto Brasil (Vila Real lll), localizado na praia de Pirangi do Norte. O imóvel possui 150m² de área privativa, 3 suítes, sala ampla, varanda com bela vista, lavabo e dependência completa. Disponível para locação de temporada no período de 28/12 a 01/02/2027, com valor de diária de R$ 1.700,00 e período mínimo de 30 dias.",
+      "alt_text_seo": "Sala ampla com mesa de jantar e acesso à varanda em apartamento mobiliado para aluguel de temporada em Pirangi do Norte, Parnamirim - RN",
+      "imagem_capa": {
+        "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-01.webp",
+        "width": 1200,
+        "height": 1200,
+        "alt": "Sala ampla com mesa de jantar e acesso à varanda em apartamento mobiliado para aluguel de temporada em Pirangi do Norte, Parnamirim - RN"
+      },
+      "imagens": [
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-01.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Sala ampla com mesa de jantar e acesso à varanda em apartamento mobiliado para aluguel de temporada em Pirangi do Norte, Parnamirim - RN"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-02.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 2"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-03.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 3"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-04.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 4"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-05.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 5"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-06.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 6"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-07.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 7"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-08.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 8"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-09.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 9"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-10.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 10"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-11.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 11"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-12.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 12"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-13.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 13"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-14.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 14"
+        },
+        {
+          "src": "assets/imoveis/DhBfO66E20d/apartamento-pirangi-do-norte-15.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Apartamento Mobiliado no Condomínio Porto Brasil em Pirangi do Norte - Foto 15"
+        }
+      ],
+      "videos": [],
+      "tem_video": false,
+      "localidade": "Pirangi do Norte",
+      "finalidades": [
+        "Aluguel"
+      ],
+      "operacao": "locacao",
+      "preco_numerico_attr": "1700.00",
+      "metragem_numerico_attr": "150.00",
+      "quartos_numerico_attr": "3",
+      "vagas_numerico_attr": "",
+      "texto_busca": "apartamento mobiliado no condomínio porto brasil apartamento aluguel pirangi do norte parnamirim - rn r$ 1.700/dia 3 suítes 150 m² excelente apartamento mobiliado no condomínio porto brasil (vila real lll), localizado na praia de pirangi do norte. o imóvel possui 150m² de área privativa, 3 suítes, sala ampla, varanda com bela vista, lavabo e dependência completa. disponível para locação de temporada no período de 28/12 a 01/02/2027, com valor de diária de r$ 1.700,00 e período mínimo de 30 dias.",
+      "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Apartamento%20Mobiliado%20no%20Condom%C3%ADnio%20Porto%20Brasil%20%28Pirangi%20do%20Norte%2C%20R%24%201.700/dia%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
+    },
     {
       "id": "DgPmNjYGw-w",
       "slug": "apartamento-capim-macio-dgpmnjygw-w",
@@ -1461,6 +1594,5 @@
       "texto_busca": "casa em condomínio belo jardim no neópolis casa venda neópolis natal - rn a partir de r$ 510.630,00 3 quartos (1 suíte) 1 vaga condomínio residencial belo jardim, localizado em neópolis, a 200 metros da av. abel cabral. casas prontas para morar com 3 quartos, sendo 1 suíte, acabamento de excelência, jardim privativo e estrutura completa de lazer e segurança.",
       "whatsapp_url": "https://wa.me/5584996920111?text=Ol%C3%A1%20Teresa%20Gomes%21%20Tenho%20interesse%20no%20im%C3%B3vel%3A%20Casa%20em%20Condom%C3%ADnio%20Belo%20Jardim%20no%20Ne%C3%B3polis%20%28Ne%C3%B3polis%2C%20A%20partir%20de%20R%24%20510.630%2C00%29.%20Poderia%20me%20passar%20mais%20detalhes%3F"
     }
-  ],
-  "total_indisponiveis_removidos": 10
+  ]
 }

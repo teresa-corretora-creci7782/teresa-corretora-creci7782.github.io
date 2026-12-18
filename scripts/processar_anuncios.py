@@ -347,8 +347,18 @@ def main() -> int:
             json.loads(indisponiveis_path.read_text(encoding="utf-8")).get("ids", [])
         )
 
+    saida_json = DATA_DIR / "imoveis.json"
+    existentes_por_id: dict[str, dict[str, Any]] = {}
+    existentes_ordem: list[str] = []
+    if saida_json.exists() and not args.reprocessar:
+        dados_existentes = json.loads(saida_json.read_text(encoding="utf-8"))
+        for item in dados_existentes.get("imoveis", []):
+            if item.get("id") and item["id"] not in ids_indisponiveis:
+                existentes_por_id[item["id"]] = item
+                existentes_ordem.append(item["id"])
+
     client = genai.Client(api_key=api_key)
-    imoveis_aprovados: list[dict[str, Any]] = []
+    novos_aprovados: list[dict[str, Any]] = []
     descartados = 0
 
     for idx, post in enumerate(posts, start=1):
@@ -356,6 +366,9 @@ def main() -> int:
         if shortcode in ids_indisponiveis:
             descartados += 1
             print(f"[{idx}/{len(posts)}] Pulando post indisponível {shortcode} (data/indisponiveis.json).")
+            continue
+        if shortcode in existentes_por_id and not args.reprocessar:
+            print(f"[{idx}/{len(posts)}] Já catalogado: {shortcode} ({existentes_por_id[shortcode].get('titulo', '')}) — mantido.")
             continue
         post_dir = args.raw_dir / post.get("folder", shortcode)
         caption = post.get("caption", "")
@@ -483,27 +496,34 @@ def main() -> int:
             "videos": videos_otimizados,
             "tem_video": bool(videos_otimizados),
         }
-        imoveis_aprovados.append(imovel_item)
+        novos_aprovados.append(imovel_item)
         print(
-            f"  -> APROVADO: [{imovel_item['tipo']}] {imovel_item['titulo']} "
+            f"  -> NOVO IMÓVEL APROVADO: [{imovel_item['tipo']}] {imovel_item['titulo']} "
             f"| {imovel_item['bairro']} | {imovel_item['preco']}"
         )
+
+    # Mescla novos imóveis no topo mantendo os existentes curados intactos
+    ids_novos = {im["id"] for im in novos_aprovados}
+    imoveis_finais = novos_aprovados + [
+        existentes_por_id[eid] for eid in existentes_ordem if eid not in ids_novos
+    ]
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     catalogo = {
         "gerado_em": datetime.now(timezone.utc).isoformat(),
         "total_analisados": len(posts),
-        "total_aprovados": len(imoveis_aprovados),
+        "total_aprovados": len(imoveis_finais),
+        "total_novos": len(novos_aprovados),
         "total_descartados": descartados,
-        "imoveis": imoveis_aprovados,
+        "imoveis": imoveis_finais,
     }
-    saida_json = DATA_DIR / "imoveis.json"
     saida_json.write_text(
         json.dumps(catalogo, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(
-        f"\n[OK] Etapa 2 concluída! {len(imoveis_aprovados)} imóveis aprovados, "
-        f"{descartados} descartados.\nCatálogo salvo em: {saida_json}"
+        f"\n[OK] Etapa 2 concluída! {len(novos_aprovados)} novo(s) imóvel(is) adicionado(s), "
+        f"{len(imoveis_finais)} no catálogo total, {descartados} descartados.\n"
+        f"Catálogo salvo em: {saida_json}"
     )
     return 0
 
